@@ -1,71 +1,127 @@
-<div align="center">
-
-# Muhammad Ainul Fuady
-
-Backend Developer · Informatics Engineering, Universitas Trunojoyo Madura
-
-<p>
-  <a href="https://ainulfuady404.vercel.app">
-    <img src="https://img.shields.io/badge/Portfolio-ainulfuady404.vercel.app-2563EB?style=flat-square&logo=vercel&logoColor=white" alt="Portfolio" />
-  </a>
-  <a href="mailto:ainulfuadi1234@gmail.com">
-    <img src="https://img.shields.io/badge/Email-ainulfuadi1234@gmail.com-1E293B?style=flat-square&logo=gmail&logoColor=38BDF8" alt="Email" />
-  </a>
-  <a href="https://tools.karyaku.art">
-    <img src="https://img.shields.io/badge/Live_App-KaryakuTools-0F172A?style=flat-square&logo=googlechrome&logoColor=FBBF24" alt="KaryakuTools" />
-  </a>
-</p>
-
+<div style="text-align: center; font-style: italic; margin-bottom: 20px;">
+  ~ About Me ~
 </div>
 
----
+Hello there! Here is a list of things about me
+> - You can call me "Fuady" or "Adi".
+> - I am currently studying and focusing mostly on back-end development.
+> - I also know a little bit about front-end development.
 
-## About
+<hr>
 
-Hi, you can call me **Fuady** or **Adi**. I am an Informatics Engineering student at Universitas Trunojoyo Madura, based in Gresik, East Java.
+<div style="text-align: center; font-style: italic; margin-bottom: 20px;">
+    ~ Tech Stack ~
+</div>
 
-Most of my work sits on the backend: designing REST APIs, writing SQL transactions, and deploying web services with Go, Laravel, and Node.js. On the frontend I build interfaces with React and TypeScript, and on the side I work on Python classification models following CRISP-DM through web deployment.
+<table cellpadding="10" cellspacing="0" align="center">
+  <tr>
+    <th>Category</th>
+    <th>Tech Name</th>
+    <th>Proficiency Level</th>
+    <th>Official Website</th>
+  </tr>
+  <tr>
+    <td rowspan="5">Programming Language</td>
+    <td><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/php/php-original.svg" width="18" height="18" /> <code>PHP</code></td>
+    <td>Intermediate</td>
+    <td><a href="https://www.php.net" target="_blank">https://www.php.net</a></td>
+  </tr>
+  <tr>
+    <td><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" width="18" height="18" /> <code>Python</code></td>
+    <td>Intermediate</td>
+    <td><a href="https://www.python.org" target="_blank">https://www.python.org</a></td>
+  </tr>
+  <tr>
+    <td><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" width="18" height="18" /> <code>JavaScript</code></td>
+    <td>Advanced</td>
+    <td><a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank">https://developer.mozilla.org</a></td>
+  </tr>
+  <tr>
+    <td><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/go/go-original.svg" width="18" height="18" /> <code>Golang</code></td>
+    <td>Beginner</td>
+    <td><a href="https://go.dev" target="_blank">https://go.dev</a></td>
+  </tr>
+  <tr>
+    <td><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/java/java-original.svg" width="18" height="18" /> <code>Java</code></td>
+    <td>Beginner</td>
+    <td><a href="https://www.java.com" target="_blank">https://www.java.com</a></td>
+  </tr>
+  <tr>
+    <td>Runtime Environment</td>
+    <td><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nodejs/nodejs-original.svg" width="18" height="18" /> <code>Node.js</code></td>
+    <td>Intermediate</td>
+    <td><a href="https://nodejs.org" target="_blank">https://nodejs.org</a></td>
+  </tr>
+  <tr>
+    <td rowspan="5">Framework</td>
+    <td><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/laravel/laravel-original.svg" width="18" height="18" /> <code>Laravel</code></td>
+    <td>Intermediate</td>
+    <td><a href="https://laravel.com" target="_blank">https://laravel.com</a></td>
+  </tr>
+  <tr>
+    <td><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/django/django-plain.svg" width="18" height="18" /> <code>Django</code></td>
+    <td>Beginner</td>
+    <td><a href="https://www.djangoproject.com" target="_blank">https://www.djangoproject.com</a></td>
+  </tr>
+  <tr>
+    <td><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/flask/flask-original.svg" width="18" height="18" /> <code>Flask</code></td>
+    <td>Intermediate</td>
+    <td><a href="https://flask.palletsprojects.com" target="_blank">https://flask.palletsprojects.com</a></td>
+  </tr>
+  <tr>
+    <td><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg" width="18" height="18" /> <code>React.js</code></td>
+    <td>Beginner</td>
+    <td><a href="https://react.dev" target="_blank">https://react.dev</a></td>
+  </tr>
+  <tr>
+    <td><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/spring/spring-original.svg" width="18" height="18" /> <code>Spring Boot</code></td>
+    <td>Beginner</td>
+    <td><a href="https://spring.io/projects/spring-boot" target="_blank">https://spring.io</a></td>
+  </tr>
+  <tr>
+    <td rowspan="5">Database and Tools</td>
+    <td><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original.svg" width="18" height="18" /> <code>MySQL</code></td>
+    <td>Intermediate</td>
+    <td><a href="https://www.mysql.com" target="_blank">https://www.mysql.com</a></td>
+  </tr>
+  <tr>
+    <td><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postgresql/postgresql-original.svg" width="18" height="18" /> <code>PostgreSQL</code></td>
+    <td>Intermediate</td>
+    <td><a href="https://www.postgresql.org" target="_blank">https://www.postgresql.org</a></td>
+  </tr>
+  <tr>
+    <td><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" width="18" height="18" /> <code>Git</code></td>
+    <td>Advanced</td>
+    <td><a href="https://git-scm.com" target="_blank">https://git-scm.com</a></td>
+  </tr>
+  <tr>
+    <td><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/figma/figma-original.svg" width="18" height="18" /> <code>Figma</code></td>
+    <td>Beginner</td>
+    <td><a href="https://www.figma.com" target="_blank">https://www.figma.com</a></td>
+  </tr>
+  <tr>
+    <td><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/tailwindcss/tailwindcss-original.svg" width="18" height="18" /> <code>Tailwind CSS</code></td>
+    <td>Intermediate</td>
+    <td><a href="https://tailwindcss.com" target="_blank">https://tailwindcss.com</a></td>
+  </tr>
+</table>
 
-- Currently active as a Lab Assistant (WargaLab) teaching Web Application Development practicum (PHP and MySQL) at Jurusan Teknik Informatika UTM.
-- Open for internships, freelance projects, and web development collaborations.
+<hr>
 
----
+<div style="text-align: center; font-style: italic; margin-bottom: 20px;">
+    ~ Motto ~
+</div>
 
-## Selected Projects
+<div style="text-align: center; font-style: italic; margin-bottom: 20px; text-decoration: underline; text-underline-offset: 10px;">
+<p>
+    Small Progress Is Still Progress - PAW Since 2025
+</p>
+</div>
 
-| Project | What it does | Stack | Links |
-| :--- | :--- | :--- | :--- |
-| **KaryakuTools** | 7 free daily web utilities with no login (Short URL, TikTok & CapCut downloader, browser AI background remover, FFmpeg.wasm video-to-MP3, QR code, password generator). | React 19, TypeScript, Node.js, Hono, MongoDB, Docker | [Live](https://tools.karyaku.art) · [Repo](https://github.com/muhammadainulfuady/KaryakuTools) |
-| **GoFinance** | Daily finance tracker separating main balance, daily allowance, and savings with automatic 00:00 rollover and ACID SQL transactions. | Go, React 19, TypeScript, TiDB / MySQL, Docker | [Live](https://gofinance.karyaku.art) · [Repo](https://github.com/muhammadainulfuady/GoFinance) |
-| **Toko Rejeki Moro** | SME e-commerce web app with React frontend, Dockerized PHP Native REST API, and Midtrans QRIS webhook integration. | React, PHP Native API, MySQL, Docker | [Live](https://toko-rejeki-moro.vercel.app) · [Repo](https://github.com/muhammadainulfuady/Toko-Rejeki-Moro) |
-| **Elektronik Modern** | Electronics online store with Admin, Owner, and Customer roles plus real-time Indonesian regional address checks. | PHP, Laravel 13, Tailwind CSS, MySQL | [Repo](https://github.com/muhammadainulfuady/elektronik-modern) |
-| **ML Classification Apps** | Two deployed Python CRISP-DM web apps: footwear neatness detection (Ensemble Learning) and human vs AI voice authenticity detector (1D-CNN). | Python, Jupyter Notebook, Ensemble Learning, 1D-CNN | [Image Demo](https://citra4b.proyeksainsdata.my.id) · [Audio Demo](https://suara4b.proyeksainsdata.my.id) |
+<hr>
 
-See full breakdowns and screenshots on [ainulfuady404.vercel.app](https://ainulfuady404.vercel.app).
-
----
-
-## Core Stack
-
-Keeping the list focused on what I actually use to ship projects:
-
-| Area | Technologies |
-| :--- | :--- |
-| **Backend & API** | Go (Gin), PHP (Laravel), Node.js (Hono) |
-| **Frontend** | React, TypeScript, JavaScript, Tailwind CSS |
-| **Database & Data** | MySQL, TiDB, MongoDB, Python |
-| **Deployment & Tools** | Docker, Railway, Vercel, Git, Postman |
-
----
-
-## Experience & Campus
-
-- **Lab Assistant (WargaLab)** at Jurusan Teknik Informatika UTM (2026 - Present): manage lab operations, practicum schedules, and teach PHP & MySQL practicum classes.
-- **Research & Development Staff** at UKMFT-ITC UTM (2025): delivered 4 division programs, built the Technotainment 2025 website with Laravel, and supported Study Club sessions.
-- **IT Support Intern** at PT Sinergi Informatika Semen Indonesia (2023): handled daily hardware/software troubleshooting, OS setup, and office LAN maintenance.
-
----
-
-<div align="center">
-  <p><em>Small Progress Is Still Progress - PAW Since 2025</em></p>
+<div style="text-align: center; font-style: italic; margin-bottom: 20px; text-decoration: underline; text-underline-offset: 10px; font-size: 8px;">
+<p>
+    Markdown Reference Of <a href="https://github.com/Nacxht">https://github.com/Nacxht</a>
+</p>
 </div>
